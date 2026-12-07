@@ -3,8 +3,8 @@
     "dev": "pnpm run --parallel /dev:.*/",
     "dev:server": "cd ~/git/monolog; DATA_ROOT_DIR=../yo.eki.do pnpm run dev",
     "dev:sync": "pnpm run sync:from-dropbox && while :; do pnpm --silent run sync:to-dropbox; sleep 1; done",
-    "sync:from-dropbox": "rsync -av --no-perms ~/Dropbox/documents/yo.eki.do/ ./",
-    "sync:to-dropbox": "rsync -avq --delete --no-perms --exclude node_modules/ --exclude .git/ ./ ~/Dropbox/documents/yo.eki.do/",
+    "sync:from-dropbox": "rsync -ai --no-perms ~/Dropbox/documents/yo.eki.do/ ./",
+    "sync:to-dropbox": "rsync -ai --delete --no-perms --exclude node_modules/ --exclude .git/ ./ ~/Dropbox/documents/yo.eki.do/",
     "setup": "cd ~/git/monolog; mkdir -p static; cd static; ln -sf ../../yo.eki.do/images"
   },
   "devDependencies": {
