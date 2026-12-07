@@ -2,7 +2,7 @@
   "scripts": {
     "dev": "pnpm run --parallel /dev:.*/",
     "dev:server": "cd ~/git/monolog; DATA_ROOT_DIR=../yo.eki.do pnpm run dev",
-    "dev:sync": "while :; do rsync -avq --delete --exclude node_modules/ --exclude .git/ ./ ~/Dropbox/documents/yo.eki.do/; sleep 1; done",
+    "dev:sync": "rsync -av --no-perms ~/Dropbox/documents/yo.eki.do/ ./ && while :; do rsync -avq --delete --exclude node_modules/ --exclude .git/ ./ ~/Dropbox/documents/yo.eki.do/; sleep 1; done",
     "setup": "cd ~/git/monolog; mkdir -p static; cd static; ln -sf ../../yo.eki.do/images"
   },
   "devDependencies": {
