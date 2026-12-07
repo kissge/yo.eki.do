@@ -1,4 +1,9 @@
 {
+  "scripts": {
+    "dev": "pnpm run --parallel /dev:.*/",
+    "dev:server": "cd ~/git/monolog; DATA_ROOT_DIR=../yo.eki.do pnpm run dev",
+    "dev:sync": "while :; do rsync -avq --delete ~/Dropbox/documents/yo.eki.do/ ~/git/yo.eki.do/; sleep 1; done"
+  },
   "devDependencies": {
     "prettier": "^2.6.2",
     "prettier-plugin-md-nocjsp": "^1.2.0"
