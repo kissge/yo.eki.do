@@ -17,7 +17,7 @@ date: 2026-12-08T00:00:00+09:00
 
 そうなると、なんだか「自分も何か作らないと、もうクイズ大会をやっちゃいけないのでは？」という気分になってしまうかもしれません。
 
-<div style="font-size: 5em; line-height: 1; margin: 30dvh 0" class="nice-words">
+<div style="font-size: 3em; line-height: 1; margin: 30dvh auto" class="nice-words">
 全&zwj;然そ&zwj;ん&zwj;なこ&zwj;とな&zwj;いか&zwj;ら&zwj;ね！！！！！！！！！！！！！！
 </div>
 
